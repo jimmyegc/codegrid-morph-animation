@@ -107,6 +107,9 @@ p {
 .about p {
   width: 40%;
   text-align: center;
+  font-family: "Instrument Serif", sans-serif;
+  font-weight: 500;
+  line-height: 1.25;
 }
 
 @media(max-width: 1000px) {
